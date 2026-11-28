@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>ROLLIE'S: 35mm Film Camera — Independent Field Guide</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f3eb;
+        --paper: #fffdf7;
+        --ink: #252923;
+        --muted: #62685e;
+        --line: #dcd9cd;
+        --accent: #345c49;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 15px/1.6 system-ui,sans-serif;
+      }
+      main {
+        max-width: 1450px;
+        margin: auto;
+        padding: 32px clamp(14px,4vw,64px);
+      }
+      h1,h2 {
+        font-family: Georgia,serif;
+        font-weight: normal;
+        line-height: 1.15;
+      }
+      h1 {
+        font-size: clamp(40px,6vw,76px);
+        margin: 12px 0;
+      }
+      h2 {
+        font-size: 32px;
+        margin: 44px 0 12px;
+      }
+      a {
+        color: var(--accent);
+      }
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 24px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .lede {
+        max-width: 800px;
+        font-size: 17px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        margin: 18px 0;
+      }
+      .tools {
+        position: sticky;
+        top: 0;
+        background: var(--bg);
+        padding: 12px 0;
+        z-index: 2;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        border-bottom: 1px solid var(--line);
+      }
+      input,select,button {
+        font: inherit;
+        padding: 9px 12px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--paper);
+        color: var(--ink);
+      }
+      input[type=search] {
+        flex: 1;
+        min-width: 180px;
+      }
+      button {
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: var(--accent);
+      }
+      .tablewrap {
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 850px;
+      }
+      th,td {
+        text-align: left;
+        vertical-align: top;
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: .05em;
+        color: var(--muted);
+        cursor: pointer;
+      }
+      td:first-child {
+        font-weight: 700;
+        min-width: 130px;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tr:hover td {
+        background: color-mix(in srgb,var(--accent) 6%,transparent);
+      }
+      .highlight td:first-child {
+        color: var(--accent);
+      }
+      .highlight {
+        background: color-mix(in srgb,var(--accent) 9%,transparent);
+      }
+      .note {
+        color: var(--muted);
+        max-width: 1000px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+        gap: 12px;
+        margin: 24px 0;
+      }
+      .tile {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: 18px;
+        border-radius: 8px;
+      }
+      .tile strong {
+        font-size: 20px;
+        display: block;
+      }
+      .builder {
+        display: grid;
+        gap: 12px;
+        max-width: 650px;
+        background: var(--paper);
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .builder label {
+        display: grid;
+        gap: 4px;
+      }
+      .swatch {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 6px;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 50px;
+        padding-top: 20px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (prefers-color-scheme:dark) {
+        :root {
+          --bg: #191d1a;
+          --paper: #222823;
+          --ink: #f0eee5;
+          --muted: #b1b9ad;
+          --line: #3c463e;
+          --accent: #a5d3b6;
+        }
+      }
+      @media print {
+        .tools,nav,.builder button {
+          display: none;
+        }
+        body {
+          background: white;
+          color: black;
+        }
+        main {
+          padding: 0;
+        }
+        table {
+          min-width: 0;
+          font-size: 9pt;
+        }
+        th,td {
+          padding: 5px;
+        }
+        tr {
+          break-inside: avoid;
+        }
+        .tablewrap {
+          overflow: visible;
+        }
+        h2 {
+          break-after: avoid;
+        }
+      }
+      .visual-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(170px,1fr));
+        gap: 14px;
+        margin: 20px 0;
+      }
+      .visual-gallery figure {
+        margin: 0;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+      .visual-gallery img {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+        display: block;
+        margin-bottom: 8px;
+      }
+      .visual-gallery figcaption {
+        font-weight: 600;
+        font-size: 13px;
+      }
+      .visual-gallery a {
+        font-size: 12px;
+        display: block;
+        margin-bottom: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow">Field notes / analog photography</div>
+        <h1>ROLLIE'S: 35mm Film Camera</h1>
+        <p class="lede">An independent searchable reference to ROLLIES camera, lens and film presets, their likely real-world inspirations, visual characteristics and artists to study.</p>
+        <p class="note">Visual galleries load online reference thumbnails from Wikipedia when available. These may differ from the original chat images; links to further photographs remain available if thumbnails cannot load.</p>
+        <aside class="note" style="border:1px solid var(--line);padding:1rem;margin:1rem 0">
+          <strong>Independent, AI-generated assessment — not an official ROLLIES guide.</strong>
+          <p>This assessment is the work of ChatGPT, based on user-provided screen recordings of the actual ROLLIES app. It is not affiliated with, endorsed by, or produced in collaboration with the author of ROLLIES. No access to the app’s source code, internal rendering profiles or developer documentation was used.</p>
+          <h3>How this assessment was made</h3>
+          <p>ChatGPT inspected the recorded menus and transcribed visible preset names, descriptions, format, speed, year and lens zoom labels. It compared these clues with general photographic knowledge of historical camera designs, film families, lens focal lengths and optical effects. Movie presets were matched by title clues, dates and color palettes. The resulting real-world matches are hypotheses, not confirmed developer intent. Artist references are either known associations or suggested aesthetic inspiration; exact equipment use is not established for every entry.</p>
+          <p>No controlled test photographs, color measurements, optical tests or side-by-side comparisons were performed. Some earlier camera and film descriptions are abbreviated where the recording was unclear. Online reference thumbnails are illustrative and may not depict the precise model or work intended. The guide should be used as a starting point for exploration, not as a technical specification or authoritative historical source.</p>
+        </aside>
+      </header>
+      <p class="note">Adapted from the preceding reference guide. App labels and descriptions are transcribed or shortened as in that guide, not independently re-transcribed here. Real-world mappings are inferred, not developer-confirmed. Artist names may refer to a camera or film family or a visual style rather than an exact model or emulsion. A dash means no specific association was established. The app brand name could not be confirmed.</p>
+      <nav>
+        <a href="#s0">Cameras</a>
+        <a href="#lenses">Lenses</a>
+        <a href="#s1">Movie colors</a>
+        <a href="#s2">Our picks</a>
+        <a href="#s3">Color negative</a>
+        <a href="#s4">Cinema</a>
+        <a href="#s5">Slide</a>
+        <a href="#s6">Instant</a>
+        <a href="#s7">Black and white</a>
+        <a href="#s8">Suggested recipes</a>
+        <a href="#visual-artists">Visual inspiration</a>
+        <a href="#lens-visuals">Lens photos</a>
+      </nav>
+      <div class="tools">
+        <input aria-label="Search guide" id="search" placeholder="Search presets, films, artists, ISO…" type="search"/>
+        <button onclick="document.getElementById('search').value='';filter()">Clear</button>
+        <button onclick="print()">Print</button>
+        <span aria-live="polite" id="count">
+        </span>
+      </div>
+      <section id="s0">
+        <h2>Cameras <small class="eyebrow">13 entries</small></h2>
+        <p class="note">Square TLR emulates the format of a Yashica-D, not a measured lens profile. Real TLRs can be very sharp; real 645 negatives are approximately 4:3.</p>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">App specs ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">Likely real camera ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Classic S</td>
+                <td>35mm rangefinder · 3:2</td>
+                <td>The original 35mm, focused by rangefinder. Honest frames with living grain.</td>
+                <td>Leica M3, M6 <a href="https://commons.wikimedia.org/w/index.php?search=Leica%20M3%2C%20M6&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Natural grain; unobtrusive street and documentary photography.</td>
+                <td>Henri Cartier-Bresson, Robert Frank, Joel Meyerowitz, Saul Leiter</td>
+              </tr>
+              <tr>
+                <td>Pro SLR</td>
+                <td>3:2 · sharpest, neutral</td>
+                <td>The press photographer’s workhorse. The sharpest, most neutral baseline.</td>
+                <td>Nikon F, F2, Canon F-1 <a href="https://commons.wikimedia.org/w/index.php?search=Nikon%20F%2C%20F2%2C%20Canon%20F-1&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean, technically accurate baseline.</td>
+                <td>Gordon Parks, Peter Beard, Don McCullin</td>
+              </tr>
+              <tr>
+                <td>Square TLR</td>
+                <td>6×6 · 1:1 · soft corners</td>
+                <td>A 6×6 square you compose looking down. Soft corners, gently lifted blacks.</td>
+                <td>Yashica-D, Rolleiflex, Rolleicord, Mamiya C330 <a href="https://commons.wikimedia.org/w/index.php?search=Yashica-D%2C%20Rolleiflex%2C%20Rolleicord%2C%20Mamiya%20C330&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Deliberate square compositions, environmental portraits and quiet street scenes.</td>
+                <td>Vivian Maier, Diane Arbus, Fan Ho, Richard Avedon, Irving Penn (TLR family)</td>
+              </tr>
+              <tr>
+                <td>Half Frame</td>
+                <td>Two shots, one print · gritty grain</td>
+                <td>Splits one frame into two. Big grain from a tiny negative.</td>
+                <td>Olympus Pen, Canon Demi <a href="https://commons.wikimedia.org/w/index.php?search=Olympus%20Pen%2C%20Canon%20Demi&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Diptychs, juxtaposition and visual storytelling.</td>
+                <td>Diptych photography</td>
+              </tr>
+              <tr>
+                <td>Half Frame Single</td>
+                <td>One shot, one photo · gritty grain</td>
+                <td>One half-frame shot on its own: the tall little frame and its big grain, one press, one photo.</td>
+                <td>Olympus Pen F, Pentax 17 <a href="https://commons.wikimedia.org/w/index.php?search=Olympus%20Pen%20F%2C%20Pentax%2017&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Vertical spontaneous photographs with pronounced grain.</td>
+                <td>No specific artist established</td>
+              </tr>
+              <tr>
+                <td>Medium 645</td>
+                <td>5:4 · clean, low grain</td>
+                <td>Medium-format breathing room. Fine grain, long tones, the smoothest look.</td>
+                <td>Pentax 645, Mamiya 645, Contax 645 <a href="https://commons.wikimedia.org/w/index.php?search=Pentax%20645%2C%20Mamiya%20645%2C%20Contax%20645&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Smooth editorial portraits and landscapes; real 645 is closer to 4:3.</td>
+                <td>Jose Villa, Elizabeth Messina</td>
+              </tr>
+              <tr>
+                <td>Instant Square</td>
+                <td>1:1 · faded tones</td>
+                <td>An instant square that fades as it develops. Lifted blacks, deep vignette.</td>
+                <td>Polaroid SX-70, 600 <a href="https://commons.wikimedia.org/w/index.php?search=Polaroid%20SX-70%2C%20600&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dreamy intimate snapshots.</td>
+                <td>Andy Warhol, David Hockney, André Kertész</td>
+              </tr>
+              <tr>
+                <td>Instant Wide</td>
+                <td>5:4 · warm, soft</td>
+                <td>The wide instant frame. Warm and soft — on group-photo duty.</td>
+                <td>Fujifilm Instax Wide <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Instax%20Wide&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Casual gatherings and warm environmental portraits.</td>
+                <td>No specific artist established</td>
+              </tr>
+              <tr>
+                <td>Pocket 110</td>
+                <td>4:3 · deep vignette</td>
+                <td>A 110 cartridge that fits in a pocket. Chunky grain, heavy vignette.</td>
+                <td>Pentax Auto 110, Kodak Pocket Instamatic <a href="https://commons.wikimedia.org/w/index.php?search=Pentax%20Auto%20110%2C%20Kodak%20Pocket%20Instamatic&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>1970s–80s family-album nostalgia.</td>
+                <td>No specific artist established</td>
+              </tr>
+              <tr>
+                <td>Toy Plastic</td>
+                <td>1:1 · vignette and leaks</td>
+                <td>A toy camera with a plastic lens. Light leaks, vignettes, lovable chaos.</td>
+                <td>Holga 120N, Diana <a href="https://commons.wikimedia.org/w/index.php?search=Holga%20120N%2C%20Diana&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dreamlike imperfections and atmosphere.</td>
+                <td>Michael Ackerman, Susan Burnstine (style references)</td>
+              </tr>
+              <tr>
+                <td>Disposable</td>
+                <td>3:2 · flash look, leaks</td>
+                <td>The one from the travel bag. Flash-blasted contrast, a hard vignette.</td>
+                <td>Kodak FunSaver, Fujifilm QuickSnap <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20FunSaver%2C%20Fujifilm%20QuickSnap&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Raw candid party and vacation snapshots.</td>
+                <td>Snapshot aesthetic</td>
+              </tr>
+              <tr>
+                <td>Box 6×9</td>
+                <td>3:2 · soft, lo-fi</td>
+                <td>A box camera the hundred-year-old way. Soft corners, a worn lo-fi tone.</td>
+                <td>Kodak Brownie, Agfa Box <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Brownie%2C%20Agfa%20Box&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Antique family-album character.</td>
+                <td>Early amateur photography</td>
+              </tr>
+              <tr>
+                <td>Pinhole</td>
+                <td>1:1 · extreme vignette, endless focus</td>
+                <td>No lens — just a pinhole. Extreme vignette, focus everywhere at once.</td>
+                <td>Zero Image 2000, homemade pinhole cameras <a href="https://commons.wikimedia.org/w/index.php?search=Zero%20Image%202000%2C%20homemade%20pinhole%20cameras&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Ethereal landscapes and unusual perspectives.</td>
+                <td>Justin Quinnell, Eric Renner</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visual-gallery">
+          <figure data-topic="Leica M3">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Leica%20M3" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Classic S — Leica M3</figcaption>
+          </figure>
+          <figure data-topic="Nikon F">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Nikon%20F" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Pro SLR — Nikon F</figcaption>
+          </figure>
+          <figure data-topic="Yashica-D">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Yashica-D" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Square TLR — Yashica-D</figcaption>
+          </figure>
+          <figure data-topic="Olympus Pen F">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Olympus%20Pen%20F" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Half Frame — Olympus Pen F</figcaption>
+          </figure>
+          <figure data-topic="Pentax 17">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Pentax%2017" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Half Frame Single — Pentax 17</figcaption>
+          </figure>
+          <figure data-topic="Mamiya 645">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Mamiya%20645" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Medium 645 — Mamiya 645</figcaption>
+          </figure>
+          <figure data-topic="Polaroid SX-70">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Polaroid%20SX-70" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Instant Square — Polaroid SX-70</figcaption>
+          </figure>
+          <figure data-topic="Instax">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Instax" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Instant Wide — Instax</figcaption>
+          </figure>
+          <figure data-topic="Pentax Auto 110">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Pentax%20Auto%20110" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Pocket 110 — Pentax Auto 110</figcaption>
+          </figure>
+          <figure data-topic="Holga">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Holga" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Toy Plastic — Holga</figcaption>
+          </figure>
+          <figure data-topic="Disposable camera">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Disposable%20camera" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Disposable — Disposable camera</figcaption>
+          </figure>
+          <figure data-topic="Brownie (camera)">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Brownie%20%28camera%29" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Box 6×9 — Brownie (camera)</figcaption>
+          </figure>
+          <figure data-topic="Pinhole camera">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Pinhole%20camera" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Pinhole — Pinhole camera</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="lenses">
+        <h2>Lenses <small class="eyebrow">17 entries</small></h2>
+        <p class="note">Names, specifications, zoom labels and descriptions transcribed from the lens recording. Real lens examples are inferred, not confirmed. Zoom labels are app values, not optical magnification or crop-factor measurements. Artist references are aesthetic or focal-length associations, not verified use of the exact lens.</p>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App lens ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">App specs ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App zoom ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real lens / family ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">ChatGPT interpretation / uses ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / aesthetic references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>28mm f2.8</td>
+                <td>Wide · street</td>
+                <td>1.1×</td>
+                <td>A wide that takes in the alley and the sky. Street fundamentals.</td>
+                <td>Nikkor 28mm f/2.8 AI-S; generic wide prime</td>
+                <td>Broad environmental context; close viewpoints exaggerate depth. Street, architecture, travel.</td>
+                <td>Garry Winogrand — wide-angle street reference</td>
+              </tr>
+              <tr>
+                <td>35mm f2</td>
+                <td>Semi-wide · everyday</td>
+                <td>1.4×</td>
+                <td>The view your own eyes see. The glass that never leaves the camera.</td>
+                <td>Leica Summicron-M 35mm f/2; Nikkor 35mm f/2</td>
+                <td>Natural-looking environmental portraits and everyday scenes; moderate background separation.</td>
+                <td>Alex Webb — 35mm street reference</td>
+              </tr>
+              <tr>
+                <td>50mm f1.4</td>
+                <td>Standard · portraits</td>
+                <td>2.0×</td>
+                <td>The f1.4 standard. Eye-level perspective, highlights that bloom.</td>
+                <td>Leica Summilux 50mm f/1.4; Super-Takumar 50mm f/1.4</td>
+                <td>Fast normal prime; shallow focus and possible wide-open glow.</td>
+                <td>Henri Cartier-Bresson — 50mm focal-length reference, not exact lens</td>
+              </tr>
+              <tr>
+                <td>85mm f1.8</td>
+                <td>Short tele · portraits</td>
+                <td>3.5×</td>
+                <td>A short tele that flatters faces. Slightly soft — kind to skin.</td>
+                <td>Nikkor 85mm f/1.8; Canon EF 85mm f/1.8</td>
+                <td>Comfortable portrait working distance, blurred backgrounds; flattering perspective from farther away.</td>
+                <td>Portraiture reference: Steve McCurry (not exact lens)</td>
+              </tr>
+              <tr>
+                <td>135mm f2.8</td>
+                <td>Tele · compression</td>
+                <td>4.9×</td>
+                <td>A tele that pulls the background close. Quietly clips out far scenes.</td>
+                <td>Canon FD 135mm f/2.8; Nikkor 135mm f/2.8</td>
+                <td>Isolates distant details; farther shooting distance gives compressed perspective.</td>
+                <td>Saul Leiter — layered telephoto compositions</td>
+              </tr>
+              <tr>
+                <td>Fisheye 8mm</td>
+                <td>Fisheye · heavy barrel distortion</td>
+                <td>1.0×</td>
+                <td>Crams 180° into the frame. The distortion and fringing are the point.</td>
+                <td>Sigma 8mm f/3.5 circular fisheye; Nikkor 8mm f/2.8</td>
+                <td>Extreme curved lines, exaggerated foregrounds; experimental architecture and action.</td>
+                <td>Skate photography reference: Atiba Jefferson</td>
+              </tr>
+              <tr>
+                <td>Vortex 85</td>
+                <td>Soft glow · dark corners</td>
+                <td>3.3×</td>
+                <td>A 19th-century portrait design. Light glows softly; the corners sink dark.</td>
+                <td>Petzval portrait design; Lomography New Petzval 85mm f/2.2</td>
+                <td>Central sharpness, peripheral swirl and vignette; painterly portraits.</td>
+                <td>Julia Margaret Cameron — historical soft portrait aesthetic</td>
+              </tr>
+              <tr>
+                <td>Cyclone 58</td>
+                <td>Hazy glow · warm, cult</td>
+                <td>2.4×</td>
+                <td>Cult glass that blooms hazy against the light. Colors fringe at the edges.</td>
+                <td>Helios 44-2 58mm f/2 (likely)</td>
+                <td>Swirling backgrounds, flare and reduced contrast in backlight; expressive portraits.</td>
+                <td>No exact artist association established</td>
+              </tr>
+              <tr>
+                <td>Anamorphic</td>
+                <td>Cine · streak flares, wide-screen</td>
+                <td>1.8×</td>
+                <td>CinemaScope glass. Flares tear sideways across the frame.</td>
+                <td>CinemaScope / Panavision anamorphic lenses</td>
+                <td>Horizontal streak flare and potentially oval bokeh; cinematic scenes. App squeeze ratio unknown.</td>
+                <td>Cinematography reference: Robert Richardson</td>
+              </tr>
+              <tr>
+                <td>Soft-Focus</td>
+                <td>Dreamy · highlight glow</td>
+                <td>3.6×</td>
+                <td>Glow made by the lens itself. Highlights smear into a dream.</td>
+                <td>Canon EF 135mm f/2.8 Softfocus; Rodenstock Imagon</td>
+                <td>Spherical-aberration-like glow around highlights; romantic portraits and flowers.</td>
+                <td>Julia Margaret Cameron — aesthetic reference</td>
+              </tr>
+              <tr>
+                <td>Thorium 50</td>
+                <td>Thorium glass · yellowed, crisp</td>
+                <td>2.0×</td>
+                <td>Thorium glass yellowed by the decades. Warm cast, firm micro-contrast.</td>
+                <td>Asahi Super-Takumar 50mm f/1.4 (thoriated versions)</td>
+                <td>Amber cast and vintage contrast; physical thorium is not implied by a digital preset.</td>
+                <td>No exact artist association established</td>
+              </tr>
+              <tr>
+                <td>Macro 60</td>
+                <td>Macro · close-up, gentle rendering</td>
+                <td>2.4×</td>
+                <td>Made for small things up close. A soft, gentle rendering.</td>
+                <td>Micro-Nikkor 60mm f/2.8; Canon EF-S 60mm f/2.8 Macro</td>
+                <td>Close-up textures and shallow depth of field; flowers, objects and details. App reproduction ratio unknown.</td>
+                <td>Karl Blossfeldt — botanical detail aesthetic</td>
+              </tr>
+              <tr>
+                <td>Tilt-Shift</td>
+                <td>Tilt · miniature focus</td>
+                <td>1.9×</td>
+                <td>Lays the focal plane down to one band. Why cities turn miniature.</td>
+                <td>Canon TS-E 45mm; Nikon PC-E lenses</td>
+                <td>Selective focus band evokes miniature scenes; real tilt and shift also enable focus-plane and architectural control.</td>
+                <td>Olivo Barbieri — miniature-city aesthetic</td>
+              </tr>
+              <tr>
+                <td>Sweet Spot 50</td>
+                <td>Sweet spot · radial blur</td>
+                <td>2.0×</td>
+                <td>One point stays sharp; everything else streams outward.</td>
+                <td>Lensbaby Sweet 50 optic (likely)</td>
+                <td>Localized sharpness with radial blur; expressive portraits and details.</td>
+                <td>No exact artist association established</td>
+              </tr>
+              <tr>
+                <td>35-70mm f3.5</td>
+                <td>Standard zoom · film-era kit</td>
+                <td>1.4×</td>
+                <td>The film-era kit zoom. Never flashy, always does its job.</td>
+                <td>Nikkor 35–70mm f/3.5 AI-S</td>
+                <td>Flexible moderate wide to short tele framing; everyday travel and portraits.</td>
+                <td>No exact artist association established</td>
+              </tr>
+              <tr>
+                <td>28-85mm f3.5</td>
+                <td>Wide zoom · travel</td>
+                <td>1.1×</td>
+                <td>Wide to short-tele in one barrel. The one lens you pack for a trip.</td>
+                <td>Nikkor 28–85mm f/3.5–4.5; Contax Vario-Sonnar 28–85mm f/3.3–4</td>
+                <td>Versatile travel framing; real examples often have variable maximum aperture.</td>
+                <td>No exact artist association established</td>
+              </tr>
+              <tr>
+                <td>70-210mm f4</td>
+                <td>Tele zoom · compression</td>
+                <td>2.9×</td>
+                <td>A tele zoom that clips scenes out. Distance compressed into the frame.</td>
+                <td>Minolta AF 70–210mm f/4; Nikon 70–210mm f/4 AF</td>
+                <td>Distant subjects, layered landscapes and isolated details; compression depends on viewpoint.</td>
+                <td>No exact artist association established</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section id="lens-visuals">
+        <h2>Lens visual references</h2>
+        <p class="note">Illustrative online references; not samples produced by ROLLIES.</p>
+        <div class="visual-gallery">
+          <figure data-topic="Nikon 28mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Nikon%2028mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>28mm f2.8 — Nikon 28mm lens</figcaption>
+          </figure>
+          <figure data-topic="Leica Summicron 35mm">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Leica%20Summicron%2035mm" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>35mm f2 — Leica Summicron 35mm</figcaption>
+          </figure>
+          <figure data-topic="Super Takumar 50mm">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Super%20Takumar%2050mm" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>50mm f1.4 — Super Takumar 50mm</figcaption>
+          </figure>
+          <figure data-topic="Nikon 85mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Nikon%2085mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>85mm f1.8 — Nikon 85mm lens</figcaption>
+          </figure>
+          <figure data-topic="Canon FD 135mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Canon%20FD%20135mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>135mm f2.8 — Canon FD 135mm lens</figcaption>
+          </figure>
+          <figure data-topic="Fisheye lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Fisheye%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Fisheye 8mm — Fisheye lens</figcaption>
+          </figure>
+          <figure data-topic="Petzval lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Petzval%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Vortex 85 — Petzval lens</figcaption>
+          </figure>
+          <figure data-topic="Helios 44-2">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Helios%2044-2" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Cyclone 58 — Helios 44-2</figcaption>
+          </figure>
+          <figure data-topic="Anamorphic lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Anamorphic%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Anamorphic — Anamorphic lens</figcaption>
+          </figure>
+          <figure data-topic="Soft focus lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Soft%20focus%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Soft-Focus — Soft focus lens</figcaption>
+          </figure>
+          <figure data-topic="Super Takumar 50mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Super%20Takumar%2050mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Thorium 50 — Super Takumar 50mm lens</figcaption>
+          </figure>
+          <figure data-topic="Macro photography lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Macro%20photography%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Macro 60 — Macro photography lens</figcaption>
+          </figure>
+          <figure data-topic="Tilt shift photography">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Tilt%20shift%20photography" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Tilt-Shift — Tilt shift photography</figcaption>
+          </figure>
+          <figure data-topic="Lensbaby Sweet 50">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Lensbaby%20Sweet%2050" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Sweet Spot 50 — Lensbaby Sweet 50</figcaption>
+          </figure>
+          <figure data-topic="Nikon 35-70mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Nikon%2035-70mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>35-70mm f3.5 — Nikon 35-70mm lens</figcaption>
+          </figure>
+          <figure data-topic="Nikon 28-85mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Nikon%2028-85mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>28-85mm f3.5 — Nikon 28-85mm lens</figcaption>
+          </figure>
+          <figure data-topic="Minolta 70-210mm lens">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Minolta%2070-210mm%20lens" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>70-210mm f4 — Minolta 70-210mm lens</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s1">
+        <h2>Movie colors <small class="eyebrow">20 entries</small></h2>
+        <p class="note">These emulate finished movie palettes, not necessarily physical film stocks. Artists listed are cinematographers; ISO is the app setting.</p>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Budapest Pink</td>
+                <td>200</td>
+                <td>2014</td>
+                <td>Pastel pink, plum shadows</td>
+                <td>The Grand Budapest Hotel <a href="https://commons.wikimedia.org/w/index.php?search=The%20Grand%20Budapest%20Hotel&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Storybook pastels and purple shadows.</td>
+                <td>Robert Yeoman</td>
+              </tr>
+              <tr>
+                <td>Versailles</td>
+                <td>100</td>
+                <td>2006</td>
+                <td>Powder pink, baby blue, ivory</td>
+                <td>Marie Antoinette <a href="https://commons.wikimedia.org/w/index.php?search=Marie%20Antoinette&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Airy confectionery colors.</td>
+                <td>Lance Acord</td>
+              </tr>
+              <tr>
+                <td>Purple Motel</td>
+                <td>200</td>
+                <td>2017</td>
+                <td>Lilac, candy pink, Florida blue</td>
+                <td>The Florida Project <a href="https://commons.wikimedia.org/w/index.php?search=The%20Florida%20Project&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Playful saturated ordinary surroundings.</td>
+                <td>Alexis Zabé</td>
+              </tr>
+              <tr>
+                <td>Asteroid 55</td>
+                <td>100</td>
+                <td>2023</td>
+                <td>Apricot desert, mint sky</td>
+                <td>Asteroid City <a href="https://commons.wikimedia.org/w/index.php?search=Asteroid%20City&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Retro Americana, turquoise and desert warmth.</td>
+                <td>Robert Yeoman</td>
+              </tr>
+              <tr>
+                <td>Scout Summer</td>
+                <td>200</td>
+                <td>2012</td>
+                <td>Mustard, khaki, faded sky</td>
+                <td>Moonrise Kingdom <a href="https://commons.wikimedia.org/w/index.php?search=Moonrise%20Kingdom&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Nostalgic summer camp.</td>
+                <td>Robert Yeoman</td>
+              </tr>
+              <tr>
+                <td>Montmartre</td>
+                <td>400</td>
+                <td>2001</td>
+                <td>Velvet red, olive green, gold</td>
+                <td>Amélie <a href="https://commons.wikimedia.org/w/index.php?search=Am%C3%A9lie&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Romantic richly colored interiors.</td>
+                <td>Bruno Delbonnel</td>
+              </tr>
+              <tr>
+                <td>Peach Summer 83</td>
+                <td>200</td>
+                <td>2017</td>
+                <td>Olive, champagne, apricot skin</td>
+                <td>Call Me by Your Name <a href="https://commons.wikimedia.org/w/index.php?search=Call%20Me%20by%20Your%20Name&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Mediterranean summer warmth.</td>
+                <td>Sayombhu Mukdeeprom</td>
+              </tr>
+              <tr>
+                <td>Lisbon Summer</td>
+                <td>400</td>
+                <td>1999</td>
+                <td>Faded yellow, sage, lifted blacks</td>
+                <td>The Virgin Suicides <a href="https://commons.wikimedia.org/w/index.php?search=The%20Virgin%20Suicides&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Hazy suburban melancholy.</td>
+                <td>Edward Lachman</td>
+              </tr>
+              <tr>
+                <td>Coral Future</td>
+                <td>200</td>
+                <td>2013</td>
+                <td>Coral red, warm peach, no blue</td>
+                <td>Her <a href="https://commons.wikimedia.org/w/index.php?search=Her&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Intimate warm modern environments.</td>
+                <td>Hoyte van Hoytema</td>
+              </tr>
+              <tr>
+                <td>Room 237</td>
+                <td>400</td>
+                <td>1980</td>
+                <td>Hotel gold, carpet red, old brown</td>
+                <td>The Shining <a href="https://commons.wikimedia.org/w/index.php?search=The%20Shining&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Unsettling vintage interiors.</td>
+                <td>John Alcott</td>
+              </tr>
+              <tr>
+                <td>City of Stars</td>
+                <td>400</td>
+                <td>2016</td>
+                <td>Violet blue hour, sunset peach</td>
+                <td>La La Land <a href="https://commons.wikimedia.org/w/index.php?search=La%20La%20Land&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Romantic theatrical twilight.</td>
+                <td>Linus Sandgren</td>
+              </tr>
+              <tr>
+                <td>Night Drive</td>
+                <td>800</td>
+                <td>2011</td>
+                <td>Hot pink neon, blue-black night</td>
+                <td>Drive <a href="https://commons.wikimedia.org/w/index.php?search=Drive&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Neon noir and dramatic shadows.</td>
+                <td>Newton Thomas Sigel</td>
+              </tr>
+              <tr>
+                <td>Neon Angel</td>
+                <td>1600</td>
+                <td>1995</td>
+                <td>Fluorescent green, sodium yellow</td>
+                <td>Fallen Angels <a href="https://commons.wikimedia.org/w/index.php?search=Fallen%20Angels&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Gritty artificial nighttime lighting.</td>
+                <td>Christopher Doyle</td>
+              </tr>
+              <tr>
+                <td>Velvet Mood</td>
+                <td>800</td>
+                <td>2000</td>
+                <td>Deep red, bottle green, low light</td>
+                <td>In the Mood for Love <a href="https://commons.wikimedia.org/w/index.php?search=In%20the%20Mood%20for%20Love&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Romantic melancholy and colored shadows.</td>
+                <td>Christopher Doyle, Mark Lee Ping-bin</td>
+              </tr>
+              <tr>
+                <td>Moonlit Blue</td>
+                <td>800</td>
+                <td>2016</td>
+                <td>Cobalt, teal, rose skin</td>
+                <td>Moonlight <a href="https://commons.wikimedia.org/w/index.php?search=Moonlight&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Deep blue environments and luminous skin.</td>
+                <td>James Laxton</td>
+              </tr>
+              <tr>
+                <td>Dust 2049</td>
+                <td>400</td>
+                <td>2017</td>
+                <td>Orange haze, black structures</td>
+                <td>Blade Runner 2049 <a href="https://commons.wikimedia.org/w/index.php?search=Blade%20Runner%202049&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Monochromatic amber atmosphere.</td>
+                <td>Roger Deakins</td>
+              </tr>
+              <tr>
+                <td>Desert Chrome</td>
+                <td>100</td>
+                <td>2015</td>
+                <td>Orange sand, cyan sky</td>
+                <td>Mad Max: Fury Road <a href="https://commons.wikimedia.org/w/index.php?search=Mad%20Max%3A%20Fury%20Road&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Aggressive warm/cool contrast.</td>
+                <td>John Seale</td>
+              </tr>
+              <tr>
+                <td>Giallo 77</td>
+                <td>400</td>
+                <td>1977</td>
+                <td>Pure red, cobalt, teal</td>
+                <td>Suspiria <a href="https://commons.wikimedia.org/w/index.php?search=Suspiria&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Expressionistic horror lighting.</td>
+                <td>Luciano Tovoli</td>
+              </tr>
+              <tr>
+                <td>Code Green</td>
+                <td>400</td>
+                <td>1999</td>
+                <td>Green in the whites and skin</td>
+                <td>The Matrix <a href="https://commons.wikimedia.org/w/index.php?search=The%20Matrix&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Artificial dystopian greens.</td>
+                <td>Bill Pope</td>
+              </tr>
+              <tr>
+                <td>Monolith</td>
+                <td>100</td>
+                <td>1968</td>
+                <td>Neutral white, one signal red</td>
+                <td>2001: A Space Odyssey <a href="https://commons.wikimedia.org/w/index.php?search=2001%3A%20A%20Space%20Odyssey&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Sterile architecture and vivid red accents.</td>
+                <td>Geoffrey Unsworth</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visual-gallery">
+          <figure data-topic="The Grand Budapest Hotel">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=The%20Grand%20Budapest%20Hotel" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Budapest Pink — The Grand Budapest Hotel</figcaption>
+          </figure>
+          <figure data-topic="Marie Antoinette">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Marie%20Antoinette" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Versailles — Marie Antoinette</figcaption>
+          </figure>
+          <figure data-topic="The Florida Project">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=The%20Florida%20Project" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Purple Motel — The Florida Project</figcaption>
+          </figure>
+          <figure data-topic="Asteroid City">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Asteroid%20City" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Asteroid 55 — Asteroid City</figcaption>
+          </figure>
+          <figure data-topic="Moonrise Kingdom">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Moonrise%20Kingdom" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Scout Summer — Moonrise Kingdom</figcaption>
+          </figure>
+          <figure data-topic="Amélie">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Am%C3%A9lie" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Montmartre — Amélie</figcaption>
+          </figure>
+          <figure data-topic="Call Me by Your Name">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Call%20Me%20by%20Your%20Name" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Peach Summer 83 — Call Me by Your Name</figcaption>
+          </figure>
+          <figure data-topic="The Virgin Suicides">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=The%20Virgin%20Suicides" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Lisbon Summer — The Virgin Suicides</figcaption>
+          </figure>
+          <figure data-topic="Her">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Her" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Coral Future — Her</figcaption>
+          </figure>
+          <figure data-topic="The Shining">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=The%20Shining" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Room 237 — The Shining</figcaption>
+          </figure>
+          <figure data-topic="La La Land">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=La%20La%20Land" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>City of Stars — La La Land</figcaption>
+          </figure>
+          <figure data-topic="Drive">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Drive" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Night Drive — Drive</figcaption>
+          </figure>
+          <figure data-topic="Fallen Angels">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Fallen%20Angels" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Neon Angel — Fallen Angels</figcaption>
+          </figure>
+          <figure data-topic="In the Mood for Love">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=In%20the%20Mood%20for%20Love" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Velvet Mood — In the Mood for Love</figcaption>
+          </figure>
+          <figure data-topic="Moonlight">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Moonlight" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Moonlit Blue — Moonlight</figcaption>
+          </figure>
+          <figure data-topic="Blade Runner 2049">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Blade%20Runner%202049" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Dust 2049 — Blade Runner 2049</figcaption>
+          </figure>
+          <figure data-topic="Mad Max: Fury Road">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Mad%20Max%3A%20Fury%20Road" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Desert Chrome — Mad Max: Fury Road</figcaption>
+          </figure>
+          <figure data-topic="Suspiria">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Suspiria" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Giallo 77 — Suspiria</figcaption>
+          </figure>
+          <figure data-topic="The Matrix">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=The%20Matrix" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Code Green — The Matrix</figcaption>
+          </figure>
+          <figure data-topic="2001: A Space Odyssey">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=2001%3A%20A%20Space%20Odyssey" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Monolith — 2001: A Space Odyssey</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s2">
+        <h2>Our picks <small class="eyebrow">18 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pastel 400</td>
+                <td>400</td>
+                <td>2004</td>
+                <td>Soft highlights, mint shadows</td>
+                <td>Fujifilm Pro 400H <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Pro%20400H&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Airy gardens and portraits.</td>
+                <td>Jose Villa</td>
+              </tr>
+              <tr>
+                <td>Porcelain 400</td>
+                <td>400</td>
+                <td>1998</td>
+                <td>Warm skin tones, low contrast</td>
+                <td>Kodak Portra 400 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Portra%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Natural color and forgiving highlights.</td>
+                <td>Michael Turek</td>
+              </tr>
+              <tr>
+                <td>Amber 200</td>
+                <td>200</td>
+                <td>1986</td>
+                <td>Golden, rich saturation, the ’90s</td>
+                <td>Kodak Gold 200 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Gold%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Family-album warmth in sunlight.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Emerald 400</td>
+                <td>400</td>
+                <td>1998</td>
+                <td>Green cast, vivid color</td>
+                <td>Fujifilm Superia 400 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Superia%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Cool shadows and lively greens.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Vivid 100</td>
+                <td>100</td>
+                <td>2008</td>
+                <td>Ultra-vivid, fine grain, landscapes</td>
+                <td>Kodak Ektar 100 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektar%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fine grain and rich reds.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Tungsten 800</td>
+                <td>800</td>
+                <td>2013</td>
+                <td>Tungsten, night, cinema look</td>
+                <td>CineStill 800T <a href="https://commons.wikimedia.org/w/index.php?search=CineStill%20800T&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Blue shadows and red highlight glow.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Cine 50D</td>
+                <td>50</td>
+                <td>2014</td>
+                <td>Clean, wide latitude</td>
+                <td>CineStill 50D <a href="https://commons.wikimedia.org/w/index.php?search=CineStill%2050D&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean daylight and subtle halation.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Chrome 50</td>
+                <td>50</td>
+                <td>1990</td>
+                <td>Explosive color and contrast</td>
+                <td>Fujifilm Velvia 50 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Velvia%2050&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dramatic saturated landscapes.</td>
+                <td>Galen Rowell</td>
+              </tr>
+              <tr>
+                <td>Clarity 100</td>
+                <td>100</td>
+                <td>1994</td>
+                <td>Neutral, faithful</td>
+                <td>Fujifilm Provia 100 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Provia%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Crisp, balanced slide color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Charcoal 400</td>
+                <td>400</td>
+                <td>1940</td>
+                <td>Hard contrast, gritty grain</td>
+                <td>Kodak Tri-X 400 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Tri-X%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Classic street and documentary photography.</td>
+                <td>Cartier-Bresson, Garry Winogrand, Josef Koudelka, Robert Frank</td>
+              </tr>
+              <tr>
+                <td>Reportage 400</td>
+                <td>400</td>
+                <td>1976</td>
+                <td>Classic documentary tone</td>
+                <td>Ilford HP5 Plus family <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20HP5%20Plus%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Flexible monochrome with excellent midtones.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Instant Fade</td>
+                <td>640</td>
+                <td>1972</td>
+                <td>Pastel fade, low saturation</td>
+                <td>Polaroid SX-70-inspired <a href="https://commons.wikimedia.org/w/index.php?search=Polaroid%20SX-70-inspired&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Creamy faded instant looks.</td>
+                <td>David Hockney, André Kertész (instant family)</td>
+              </tr>
+              <tr>
+                <td>Instant Mono</td>
+                <td>800</td>
+                <td>1998</td>
+                <td>Instant B&amp;W, soft</td>
+                <td>Fujifilm Instax Monochrome-inspired <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Instax%20Monochrome-inspired&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Soft intimate monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Violet Shift</td>
+                <td>400</td>
+                <td>2013</td>
+                <td>Color swap, surreal purple</td>
+                <td>LomoChrome Purple <a href="https://commons.wikimedia.org/w/index.php?search=LomoChrome%20Purple&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Green foliage becomes purple.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Infrachrome</td>
+                <td>400</td>
+                <td>1942</td>
+                <td>Infrared, greens turn pink</td>
+                <td>Kodak Aerochrome / EIR <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Aerochrome%20/%20EIR&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Surreal pink and red landscapes.</td>
+                <td>Richard Mosse</td>
+              </tr>
+              <tr>
+                <td>Redscale</td>
+                <td>200</td>
+                <td>2026</td>
+                <td>Red-orange wash, heavy mood</td>
+                <td>Redscale photography <a href="https://commons.wikimedia.org/w/index.php?search=Redscale%20photography&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Backwards-loaded color film effect.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>X-Process</td>
+                <td>200</td>
+                <td>2026</td>
+                <td>Cyan shadows, yellow highlights</td>
+                <td>Cross-processed slide film <a href="https://commons.wikimedia.org/w/index.php?search=Cross-processed%20slide%20film&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Unpredictable contrast and color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Expired</td>
+                <td>200</td>
+                <td>2026</td>
+                <td>Shifted color, fog</td>
+                <td>Expired color negative film <a href="https://commons.wikimedia.org/w/index.php?search=Expired%20color%20negative%20film&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Faded distressed colors.</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visual-gallery">
+          <figure data-topic="Kodak Portra 400">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Kodak%20Portra%20400" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Porcelain 400 — Kodak Portra 400</figcaption>
+          </figure>
+          <figure data-topic="Kodak Gold 200">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Kodak%20Gold%20200" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Amber 200 — Kodak Gold 200</figcaption>
+          </figure>
+          <figure data-topic="Kodak Ektar 100">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Kodak%20Ektar%20100" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Vivid 100 — Kodak Ektar 100</figcaption>
+          </figure>
+          <figure data-topic="CineStill 800T">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=CineStill%20800T" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Tungsten 800 — CineStill 800T</figcaption>
+          </figure>
+          <figure data-topic="Fujifilm Velvia 50">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Fujifilm%20Velvia%2050" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Chrome 50 — Fujifilm Velvia 50</figcaption>
+          </figure>
+          <figure data-topic="Kodak Tri-X 400">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Kodak%20Tri-X%20400" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Charcoal 400 — Kodak Tri-X 400</figcaption>
+          </figure>
+          <figure data-topic="Ilford HP5 Plus family">
+            <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&amp;type=image&amp;search=Ilford%20HP5%20Plus%20family" rel="noopener" target="_blank">Browse reference photos</a>
+            <figcaption>Reportage 400 — Ilford HP5 Plus family</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="s3">
+        <h2>Color negative <small class="eyebrow">25 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Blush 160</td>
+                <td>160</td>
+                <td>1998</td>
+                <td>Fine-grain portrait negative, pale, even</td>
+                <td>Kodak Portra 160NC <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Portra%20160NC&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Subtle skin tones and restrained saturation.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Candlelight 800</td>
+                <td>800</td>
+                <td>2000</td>
+                <td>Fast portrait negative, warm, forgiving</td>
+                <td>Kodak Portra 800 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Portra%20800&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Warm indoor photography and attractive grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Rosewater 160</td>
+                <td>160</td>
+                <td>2004</td>
+                <td>Portrait negative, soft blush, low contrast</td>
+                <td>Fujifilm Pro 160S <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Pro%20160S&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Delicate pink portrait tones.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Apricot 100</td>
+                <td>100</td>
+                <td>1997</td>
+                <td>Warm-climate portrait stock</td>
+                <td>Kodak Pro Image 100 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Pro%20Image%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Golden sunny environments.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Studio 160</td>
+                <td>160</td>
+                <td>1983</td>
+                <td>Studio negative, muted ’80s portrait tone</td>
+                <td>Kodak Vericolor III / VPS <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Vericolor%20III%20/%20VPS&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Vintage studio and wedding portraits.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Lifelike 100</td>
+                <td>100</td>
+                <td>1989</td>
+                <td>Fourth-layer negative, true-to-life color</td>
+                <td>Fujicolor Reala 100 <a href="https://commons.wikimedia.org/w/index.php?search=Fujicolor%20Reala%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Balanced realistic color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Butter 200</td>
+                <td>200</td>
+                <td>1990</td>
+                <td>Everyday negative, muted, slightly yellow</td>
+                <td>Kodak ColorPlus 200 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20ColorPlus%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Buttery vintage snapshots.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Picnic 400</td>
+                <td>400</td>
+                <td>2007</td>
+                <td>Consumer negative, bright and saturated</td>
+                <td>Kodak UltraMax 400 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20UltraMax%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Energetic vacation photos.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Honey 100</td>
+                <td>100</td>
+                <td>2009</td>
+                <td>Aerial-survey negative, honey warmth</td>
+                <td>Kodak Aerocolor-derived film (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Aerocolor-derived%20film&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Earthy warm colors.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Marmalade 400</td>
+                <td>400</td>
+                <td>2008</td>
+                <td>Toy-camera negative, loose, warm</td>
+                <td>Lomography Color Negative 400 <a href="https://commons.wikimedia.org/w/index.php?search=Lomography%20Color%20Negative%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Playful saturation.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Postcard 200</td>
+                <td>200</td>
+                <td>2000</td>
+                <td>Budget negative, punchy reds, holiday</td>
+                <td>Agfa Vista 200 <a href="https://commons.wikimedia.org/w/index.php?search=Agfa%20Vista%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Bright vacation colors.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Riviera 200</td>
+                <td>200</td>
+                <td>2000</td>
+                <td>Italian negative, sunny, slightly cyan</td>
+                <td>Ferrania Solaris 200 <a href="https://commons.wikimedia.org/w/index.php?search=Ferrania%20Solaris%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Mediterranean sunlight.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Meadow 200</td>
+                <td>200</td>
+                <td>2021</td>
+                <td>Everyday negative, clean greens</td>
+                <td>Fujicolor 200 <a href="https://commons.wikimedia.org/w/index.php?search=Fujicolor%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fresh greenery and balanced light.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Fern 400</td>
+                <td>400</td>
+                <td>2023</td>
+                <td>Consumer negative, deeper greens</td>
+                <td>Fujifilm 400 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Modern everyday color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Evergreen 800</td>
+                <td>800</td>
+                <td>2000</td>
+                <td>Fast consumer negative, green-leaning</td>
+                <td>Fujifilm Superia 800 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Superia%20800&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Grainy available-light color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Glacier 400</td>
+                <td>400</td>
+                <td>1995</td>
+                <td>Consumer negative, cool blue lean</td>
+                <td>Konica Centuria 400 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Konica%20Centuria%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Cool daylight blues.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Denim 400</td>
+                <td>400</td>
+                <td>1999</td>
+                <td>Discontinued consumer negative, dusty</td>
+                <td>Agfa Vista 400 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Agfa%20Vista%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dusty subdued blues.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Chalk 400</td>
+                <td>400</td>
+                <td>2023</td>
+                <td>Repackaged negative, chalky pastel</td>
+                <td>ORWO Wolfen NC400 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=ORWO%20Wolfen%20NC400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Muted powdery color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Gunmetal 400</td>
+                <td>400</td>
+                <td>2019</td>
+                <td>Desaturated art negative, gunmetal city</td>
+                <td>LomoChrome Metropolis <a href="https://commons.wikimedia.org/w/index.php?search=LomoChrome%20Metropolis&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dark urban atmosphere.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Rust 500</td>
+                <td>500</td>
+                <td>2022</td>
+                <td>Cine-derived negative, slate and rust</td>
+                <td>ORWO Wolfen NC500 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=ORWO%20Wolfen%20NC500&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Muted cinematic warmth.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Carnival 50</td>
+                <td>50</td>
+                <td>1990</td>
+                <td>Ultra-saturated negative, loudest color</td>
+                <td>Kodak Ektar / Royal Gold family (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektar%20/%20Royal%20Gold%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Exaggerated impact.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Ember 200</td>
+                <td>200</td>
+                <td>2023</td>
+                <td>New emulsion, fierce reds, wide grain</td>
+                <td>Harman Phoenix 200 <a href="https://commons.wikimedia.org/w/index.php?search=Harman%20Phoenix%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Experimental contrast and coarse grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Magenta 800</td>
+                <td>800</td>
+                <td>2008</td>
+                <td>Fast negative, heavy magenta</td>
+                <td>Lomography Color Negative 800 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Lomography%20Color%20Negative%20800&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Purple-red tones and grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Lamplight 1600</td>
+                <td>1600</td>
+                <td>2004</td>
+                <td>Very fast negative, available-light night</td>
+                <td>Fujifilm Natura 1600 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Natura%201600&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Atmospheric indoor and night photos.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Grit 1600</td>
+                <td>1600</td>
+                <td>2000</td>
+                <td>Very fast negative, gritty, cool</td>
+                <td>Fujifilm Superia 1600 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Superia%201600&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Coarse grain and cool night color.</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Artists to study:</strong> Stephen Shore — ordinary American scenes; William Eggleston — mundane objects and color; Joel Meyerowitz — color street photography; Gregory Crewdson — controlled cinematic lighting; Todd Hido — fog and night houses. These are style references, not exact stock claims.</p>
+      </section>
+      <section id="s4">
+        <h2>Cinema <small class="eyebrow">7 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cine 400D</td>
+                <td>400</td>
+                <td>2022</td>
+                <td>Daylight, warm highlights</td>
+                <td>CineStill 400D <a href="https://commons.wikimedia.org/w/index.php?search=CineStill%20400D&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>General cinematic color and highlight glow.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Backlot 250D</td>
+                <td>250</td>
+                <td>1997</td>
+                <td>Daylight, wide latitude</td>
+                <td>Kodak Vision 250D family <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Vision%20250D%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Natural daylight and broad tonal range.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Soundstage 200T</td>
+                <td>200</td>
+                <td>2010</td>
+                <td>Tungsten, balanced middle speed</td>
+                <td>Kodak Vision3 200T 5213 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Vision3%20200T%205213&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean warm-lit interiors.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Nightfall 500T</td>
+                <td>500</td>
+                <td>1996</td>
+                <td>Tungsten, deep night blues</td>
+                <td>Kodak Vision 500T 5279 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Vision%20500T%205279&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Deep blue nighttime shadows.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Multiplex 500T</td>
+                <td>500</td>
+                <td>2002</td>
+                <td>The 2000s movie look</td>
+                <td>Kodak Vision2 500T 5218 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Vision2%20500T%205218&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Smooth early-2000s Hollywood color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Olive 160T</td>
+                <td>160</td>
+                <td>2007</td>
+                <td>Soft olive, gentle contrast</td>
+                <td>Fujifilm Eterna 160T family (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Eterna%20160T%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Understated green cinematic tones.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Reversal 100D</td>
+                <td>100</td>
+                <td>1999</td>
+                <td>Crisp daylight reversal</td>
+                <td>Kodak Ektachrome 100D <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektachrome%20100D&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Rich slide-film contrast.</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Artists to study:</strong> Roger Deakins — naturalistic illumination; Christopher Doyle — expressive urban lighting; Hoyte van Hoytema — large-format detail; Robert Richardson — expressive highlights; Emmanuel Lubezki — natural light. These are style references, not exact stock claims.</p>
+      </section>
+      <section id="s5">
+        <h2>Slide <small class="eyebrow">12 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Summit 100</td>
+                <td>100</td>
+                <td>2003</td>
+                <td>Vivid landscape color</td>
+                <td>Fujifilm Velvia 100 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Velvia%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Deeply saturated nature photos.</td>
+                <td>Galen Rowell (Velvia family)</td>
+              </tr>
+              <tr>
+                <td>Blaze 100</td>
+                <td>100</td>
+                <td>1999</td>
+                <td>Very saturated</td>
+                <td>Kodak Ektachrome E100VS <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektachrome%20E100VS&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Bold slide colors.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Petal 50</td>
+                <td>50</td>
+                <td>2004</td>
+                <td>Flowers-only saturation, near fluorescent</td>
+                <td>Fujifilm Fortia 50 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Fortia%2050&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Exaggerated floral color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Punch 400</td>
+                <td>400</td>
+                <td>1994</td>
+                <td>Fast slide, punchy for its speed</td>
+                <td>Fujichrome Provia 400 family <a href="https://commons.wikimedia.org/w/index.php?search=Fujichrome%20Provia%20400%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fast contrasty transparency.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Prism 100</td>
+                <td>100</td>
+                <td>1946</td>
+                <td>Clean neutral blues</td>
+                <td>Kodak Ektachrome 100 family <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektachrome%20100%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Crisp neutral color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Azure 100</td>
+                <td>100</td>
+                <td>1997</td>
+                <td>Bright, blue-friendly consumer slide</td>
+                <td>Kodak Elite Chrome 100 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Elite%20Chrome%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Bright skies and vacations.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Satin 100</td>
+                <td>100</td>
+                <td>1997</td>
+                <td>Soft, low-contrast portraits</td>
+                <td>Kodak Ektachrome E100S / E100SW <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Ektachrome%20E100S%20/%20E100SW&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Gentle portrait transitions.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Linen 100</td>
+                <td>100</td>
+                <td>1994</td>
+                <td>Gentle, neutral consumer slide</td>
+                <td>Fujichrome Sensia 100 <a href="https://commons.wikimedia.org/w/index.php?search=Fujichrome%20Sensia%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Balanced colors.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Archive 64</td>
+                <td>64</td>
+                <td>1935</td>
+                <td>Archive look, amber and scarlet</td>
+                <td>Kodak Kodachrome 64 family <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Kodachrome%2064%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Warm documentary color.</td>
+                <td>Steve McCurry, Fred Herzog, Ernst Haas (Kodachrome family)</td>
+              </tr>
+              <tr>
+                <td>Ochre 25</td>
+                <td>25</td>
+                <td>1935</td>
+                <td>Fine grain, warm ochre</td>
+                <td>Kodak Kodachrome 25 family <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Kodachrome%2025%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fine vintage detail.</td>
+                <td>Fred Herzog (Kodachrome family)</td>
+              </tr>
+              <tr>
+                <td>Heirloom 200</td>
+                <td>200</td>
+                <td>1986</td>
+                <td>Grainy warm archive look</td>
+                <td>Kodak Kodachrome 200 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Kodachrome%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Classic warm color and more grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Remix 100</td>
+                <td>100</td>
+                <td>1984</td>
+                <td>Cross-process favorite</td>
+                <td>Agfachrome / CT Precisa-inspired (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Agfachrome%20/%20CT%20Precisa-inspired&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Unusual cross-processed colors.</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Artists to study:</strong> Steve McCurry — rich travel portraits; Fred Herzog — storefronts and urban life; Ernst Haas — motion blur and reflections; Galen Rowell — mountain landscapes and brilliant natural light.</p>
+      </section>
+      <section id="s6">
+        <h2>Instant <small class="eyebrow">4 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Instant Bright</td>
+                <td>800</td>
+                <td>1998</td>
+                <td>Cool, clean mini-print color</td>
+                <td>Fujifilm Instax Mini <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Instax%20Mini&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean bright instant color.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Instant Peel</td>
+                <td>100</td>
+                <td>1984</td>
+                <td>Peel-apart instant, cool mint cast</td>
+                <td>Fujifilm FP-100C / vintage peel-apart <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20FP-100C%20/%20vintage%20peel-apart&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Studio-proof nostalgia.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Instant Canvas</td>
+                <td>150</td>
+                <td>1972</td>
+                <td>Manipulable emulsion, aged cream</td>
+                <td>Polaroid SX-70 Time-Zero family <a href="https://commons.wikimedia.org/w/index.php?search=Polaroid%20SX-70%20Time-Zero%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Creamy manipulated instant look.</td>
+                <td>Lucas Samaras</td>
+              </tr>
+              <tr>
+                <td>Instant Edge</td>
+                <td>50</td>
+                <td>1961</td>
+                <td>Large-format instant B&amp;W, ragged edges</td>
+                <td>Polaroid Type 55 P/N <a href="https://commons.wikimedia.org/w/index.php?search=Polaroid%20Type%2055%20P/N&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Tactile monochrome borders.</td>
+                <td>Ansel Adams (Polaroid family)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Artists to study:</strong> Andy Warhol — celebrity portraits; André Kertész — contemplative SX-70 still lifes; David Hockney — photographic collages; Lucas Samaras — manipulated emulsions; Ansel Adams — testing and fine-art instant photography.</p>
+      </section>
+      <section id="s7">
+        <h2>Black and white <small class="eyebrow">34 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">App preset ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">ISO ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">App year ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">App description ↕</th>
+                <th onclick="sortTable(this,4)" scope="col" tabindex="0">Likely real equivalent ↕</th>
+                <th onclick="sortTable(this,5)" scope="col" tabindex="0">My description ↕</th>
+                <th onclick="sortTable(this,6)" scope="col" tabindex="0">Artists / references ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Graphite 400</td>
+                <td>400</td>
+                <td>1986</td>
+                <td>Fine grain at speed</td>
+                <td>Kodak T-Max 400 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20T-Max%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean detail with useful speed.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Mica 400</td>
+                <td>400</td>
+                <td>1990</td>
+                <td>Modern tabular grain at speed</td>
+                <td>Ilford Delta 400 <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20Delta%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Controlled grain and smooth grays.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Steel 400</td>
+                <td>400</td>
+                <td>2010</td>
+                <td>Neutral modern grain</td>
+                <td>AgfaPhoto APX 400 (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=AgfaPhoto%20APX%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Balanced monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Newsprint 400</td>
+                <td>400</td>
+                <td>1978</td>
+                <td>Flat, documentary</td>
+                <td>Ilford PAN 400 or surveillance-derived film (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20PAN%20400%20or%20surveillance-derived%20film&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Understated reportage.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Homespun 400</td>
+                <td>400</td>
+                <td>2009</td>
+                <td>Budget B&amp;W, plain and forgiving</td>
+                <td>Kentmere 400 <a href="https://commons.wikimedia.org/w/index.php?search=Kentmere%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Versatile everyday monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Cobblestone 400</td>
+                <td>400</td>
+                <td>1994</td>
+                <td>Czech B&amp;W, rough, budget documentary</td>
+                <td>Fomapan 400 Action <a href="https://commons.wikimedia.org/w/index.php?search=Fomapan%20400%20Action&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Old-fashioned grain and dark tones.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Asphalt 400</td>
+                <td>400</td>
+                <td>2016</td>
+                <td>Deep blacks, street contrast</td>
+                <td>JCH StreetPan 400 <a href="https://commons.wikimedia.org/w/index.php?search=JCH%20StreetPan%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dramatic rich blacks.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Silk 400</td>
+                <td>400</td>
+                <td>1991</td>
+                <td>C-41 process, smooth</td>
+                <td>Ilford XP2 / XP2 Super <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20XP2%20/%20XP2%20Super&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Forgiving chromogenic monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Cream 400</td>
+                <td>400</td>
+                <td>2004</td>
+                <td>C-41 process, creamy smooth</td>
+                <td>Kodak BW400CN <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20BW400CN&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Silky highlights and fine grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Matinee 250</td>
+                <td>250</td>
+                <td>1959</td>
+                <td>Classic motion-picture gray</td>
+                <td>Kodak Double-X 5222 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Double-X%205222&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Classic monochrome cinema.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Fifties 125</td>
+                <td>125</td>
+                <td>1938</td>
+                <td>Gentle mid-century tone</td>
+                <td>Kodak Plus-X 125 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Plus-X%20125&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Timeless portraits and documentary work.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Pewter 125</td>
+                <td>125</td>
+                <td>1968</td>
+                <td>Medium speed, soft gradation</td>
+                <td>Ilford FP4 / FP4 Plus <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20FP4%20/%20FP4%20Plus&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Smooth, sharp traditional monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Sunday 125</td>
+                <td>125</td>
+                <td>1931</td>
+                <td>Box-camera era, gentle latitude</td>
+                <td>Kodak Verichrome Pan family <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Verichrome%20Pan%20family&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Vintage family-album rendering.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Heritage 100</td>
+                <td>100</td>
+                <td>1989</td>
+                <td>Smooth mid-century tonality</td>
+                <td>Agfa APX 100 <a href="https://commons.wikimedia.org/w/index.php?search=Agfa%20APX%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fine traditional grayscale.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Bohemia 100</td>
+                <td>100</td>
+                <td>1991</td>
+                <td>Czech B&amp;W, warm classic grain</td>
+                <td>Fomapan 100 Classic <a href="https://commons.wikimedia.org/w/index.php?search=Fomapan%20100%20Classic&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Old-world midtones.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Parchment 100</td>
+                <td>100</td>
+                <td>1958</td>
+                <td>Soft vintage Chinese stock</td>
+                <td>Shanghai GP3 100 <a href="https://commons.wikimedia.org/w/index.php?search=Shanghai%20GP3%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Gentle antique monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Nitrate 80</td>
+                <td>80</td>
+                <td>1960</td>
+                <td>Cinema heritage, dense blacks</td>
+                <td>Ferrania P30 <a href="https://commons.wikimedia.org/w/index.php?search=Ferrania%20P30&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Classic Italian cinema contrast.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Marble 100</td>
+                <td>100</td>
+                <td>1986</td>
+                <td>Fine grain, smooth tones</td>
+                <td>Kodak T-Max 100 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20T-Max%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Clean architecture and landscape detail.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Mercury 100</td>
+                <td>100</td>
+                <td>1992</td>
+                <td>Modern fine grain</td>
+                <td>Ilford Delta 100 <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20Delta%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Refined crisp monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Stillwater 100</td>
+                <td>100</td>
+                <td>2000</td>
+                <td>Very smooth, long exposures</td>
+                <td>Fujifilm Neopan Acros 100 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Neopan%20Acros%20100&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Long-exposure landscapes.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Needle 50</td>
+                <td>50</td>
+                <td>1948</td>
+                <td>Slow, very sharp</td>
+                <td>Ilford Pan F / Pan F Plus <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20Pan%20F%20/%20Pan%20F%20Plus&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Fine grain and high detail.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Whisper 32</td>
+                <td>32</td>
+                <td>1933</td>
+                <td>Extremely fine grain</td>
+                <td>Kodak Panatomic-X <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20Panatomic-X&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Detailed vintage monochrome.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Feather 25</td>
+                <td>25</td>
+                <td>1989</td>
+                <td>Slow, near grainless</td>
+                <td>Agfa APX 25 <a href="https://commons.wikimedia.org/w/index.php?search=Agfa%20APX%2025&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Delicate fine detail.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Razor 25</td>
+                <td>25</td>
+                <td>1960</td>
+                <td>Slowest, sharpest, almost grainless</td>
+                <td>Adox KB14 / CMS-inspired (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Adox%20KB14%20/%20CMS-inspired&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Technical sharpness.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Halo 50</td>
+                <td>50</td>
+                <td>2010</td>
+                <td>Unmasked cine stock, glowing highlights</td>
+                <td>Cine-derived B&amp;W (uncertain) <a href="https://commons.wikimedia.org/w/index.php?search=Cine-derived%20B%26W&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Soft cinematic highlight glow.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Argent 200</td>
+                <td>200</td>
+                <td>1992</td>
+                <td>B&amp;W slide, silvery positive</td>
+                <td>Agfa Scala 200x <a href="https://commons.wikimedia.org/w/index.php?search=Agfa%20Scala%20200x&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Luminous transparency contrast.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Nocturne 1600</td>
+                <td>1600</td>
+                <td>1988</td>
+                <td>Fast, elegant night grain</td>
+                <td>Fujifilm Neopan 1600 <a href="https://commons.wikimedia.org/w/index.php?search=Fujifilm%20Neopan%201600&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Elegant night documentary.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Midnight 3200</td>
+                <td>3200</td>
+                <td>1988</td>
+                <td>Very fast, coarse</td>
+                <td>Kodak T-Max P3200 <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20T-Max%20P3200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Strong available-light texture.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Thunder 3200</td>
+                <td>3200</td>
+                <td>1998</td>
+                <td>Fast, dramatic grain</td>
+                <td>Ilford Delta 3200 <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20Delta%203200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Expressive coarse grain.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Lithograph 80</td>
+                <td>80</td>
+                <td>2019</td>
+                <td>Orthochromatic, dark reds</td>
+                <td>Ilford Ortho Plus 80 <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20Ortho%20Plus%2080&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Historically styled dark reds.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Eclipse 80</td>
+                <td>80</td>
+                <td>2009</td>
+                <td>Near-IR red response, dark skies</td>
+                <td>Rollei Retro 80S <a href="https://commons.wikimedia.org/w/index.php?search=Rollei%20Retro%2080S&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dramatic sky separation.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Horizon 200</td>
+                <td>200</td>
+                <td>1996</td>
+                <td>Extended red sensitivity</td>
+                <td>Ilford SFX 200 <a href="https://commons.wikimedia.org/w/index.php?search=Ilford%20SFX%20200&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Near-IR landscapes with filtration.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Phantom 750</td>
+                <td>750</td>
+                <td>1957</td>
+                <td>Infrared, glowing foliage</td>
+                <td>Kodak High-Speed Infrared HIE <a href="https://commons.wikimedia.org/w/index.php?search=Kodak%20High-Speed%20Infrared%20HIE&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Ethereal glowing foliage.</td>
+                <td>Simon Marsden (infrared reference)</td>
+              </tr>
+              <tr>
+                <td>Snowleaf 400</td>
+                <td>400</td>
+                <td>2005</td>
+                <td>Infrared, white leaves, black skies</td>
+                <td>Rollei Infrared 400 <a href="https://commons.wikimedia.org/w/index.php?search=Rollei%20Infrared%20400&amp;title=Special:MediaSearch&amp;type=image" rel="noopener" target="_blank" title="Find visual references">↗</a></td>
+                <td>Dramatic white foliage.</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><strong>Artists to study:</strong> Vivian Maier — square street photographs; Fan Ho — geometry and shafts of light; Diane Arbus — environmental portraits; Michael Kenna — minimalist landscapes and long exposures (also a Tri-X user); Josef Koudelka — powerful documentary compositions; Sebastião Salgado — epic monochrome; Simon Marsden — infrared ruins and Gothic landscapes.</p>
+      </section>
+      <section id="s8">
+        <h2>Suggested recipes <small class="eyebrow">18 entries</small></h2>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th onclick="sortTable(this,0)" scope="col" tabindex="0">Style ↕</th>
+                <th onclick="sortTable(this,1)" scope="col" tabindex="0">Camera ↕</th>
+                <th onclick="sortTable(this,2)" scope="col" tabindex="0">Film ↕</th>
+                <th onclick="sortTable(this,3)" scope="col" tabindex="0">Inspiration ↕</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Classic TLR with Portra</td>
+                <td>Square TLR</td>
+                <td>Porcelain 400</td>
+                <td>Natural color medium format</td>
+              </tr>
+              <tr>
+                <td>Classic TLR with FP4</td>
+                <td>Square TLR</td>
+                <td>Pewter 125</td>
+                <td>Traditional medium-format B&amp;W</td>
+              </tr>
+              <tr>
+                <td>1950s street photography</td>
+                <td>Square TLR</td>
+                <td>Charcoal 400</td>
+                <td>Vivian Maier</td>
+              </tr>
+              <tr>
+                <td>Dramatic urban geometry</td>
+                <td>Square TLR</td>
+                <td>Nitrate 80</td>
+                <td>Fan Ho</td>
+              </tr>
+              <tr>
+                <td>Quiet minimalist landscapes</td>
+                <td>Square TLR</td>
+                <td>Stillwater 100</td>
+                <td>Michael Kenna</td>
+              </tr>
+              <tr>
+                <td>Mid-century documentary</td>
+                <td>Classic S</td>
+                <td>Charcoal 400</td>
+                <td>Henri Cartier-Bresson</td>
+              </tr>
+              <tr>
+                <td>Vintage urban color</td>
+                <td>Classic S</td>
+                <td>Archive 64</td>
+                <td>Fred Herzog</td>
+              </tr>
+              <tr>
+                <td>Color and reflections</td>
+                <td>Classic S</td>
+                <td>Heirloom 200</td>
+                <td>Saul Leiter-inspired</td>
+              </tr>
+              <tr>
+                <td>1990s family memories</td>
+                <td>Disposable</td>
+                <td>Amber 200</td>
+                <td>Family snapshots</td>
+              </tr>
+              <tr>
+                <td>Fine-art portraits</td>
+                <td>Medium 645</td>
+                <td>Pastel 400</td>
+                <td>Jose Villa</td>
+              </tr>
+              <tr>
+                <td>Cinematic nighttime streets</td>
+                <td>Classic S</td>
+                <td>Neon Angel</td>
+                <td>Christopher Doyle</td>
+              </tr>
+              <tr>
+                <td>Dreamlike rural landscapes</td>
+                <td>Square TLR</td>
+                <td>Lisbon Summer</td>
+                <td>Edward Lachman</td>
+              </tr>
+              <tr>
+                <td>Minimalistic photography</td>
+                <td>Square TLR</td>
+                <td>Needle 50</td>
+                <td>Fine-art monochrome</td>
+              </tr>
+              <tr>
+                <td>Surreal woodland</td>
+                <td>Square TLR</td>
+                <td>Infrachrome</td>
+                <td>Richard Mosse</td>
+              </tr>
+              <tr>
+                <td>Antique landscapes</td>
+                <td>Box 6×9</td>
+                <td>Whisper 32</td>
+                <td>Early twentieth-century photography</td>
+              </tr>
+              <tr>
+                <td>Experimental dreamlike images</td>
+                <td>Toy Plastic</td>
+                <td>Expired</td>
+                <td>Lomography</td>
+              </tr>
+              <tr>
+                <td>Intimate still lifes</td>
+                <td>Instant Square</td>
+                <td>Instant Fade</td>
+                <td>André Kertész</td>
+              </tr>
+              <tr>
+                <td>Moody nighttime photography</td>
+                <td>Medium 645</td>
+                <td>Tungsten 800</td>
+                <td>Cinematic color</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <h2>Grain character</h2>
+        <p class="note">Qualitative interpretation, not measured app performance. Fine to coarse: Razor 25 → Stillwater 100 → Pewter 125 → Graphite 400 → Reportage 400 → Charcoal 400 → Nocturne 1600 → Thunder 3200 → Midnight 3200.</p>
+      </section>
+      <section id="visual-artists">
+        <h2>Photographic inspiration</h2>
+        <p class="note">Browse examples of each artist’s work. Online thumbnails, when available, are illustrative reference images, not necessarily photographs taken with the indicated film.</p>
+        <div class="visual-gallery">
+          <figure data-topic="Jose Villa">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Jose%20Villa%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Jose Villa</figcaption>
+          </figure>
+          <figure data-topic="Michael Turek">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Michael%20Turek%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Michael Turek</figcaption>
+          </figure>
+          <figure data-topic="Henri Cartier-Bresson">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Henri%20Cartier-Bresson%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Henri Cartier-Bresson</figcaption>
+          </figure>
+          <figure data-topic="Garry Winogrand">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Garry%20Winogrand%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Garry Winogrand</figcaption>
+          </figure>
+          <figure data-topic="Richard Mosse">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Richard%20Mosse%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Richard Mosse</figcaption>
+          </figure>
+          <figure data-topic="David Hockney">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=David%20Hockney%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>David Hockney</figcaption>
+          </figure>
+          <figure data-topic="Steve McCurry">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Steve%20McCurry%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Steve McCurry</figcaption>
+          </figure>
+          <figure data-topic="Fred Herzog">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Fred%20Herzog%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Fred Herzog</figcaption>
+          </figure>
+          <figure data-topic="Ernst Haas">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Ernst%20Haas%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Ernst Haas</figcaption>
+          </figure>
+          <figure data-topic="Galen Rowell">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Galen%20Rowell%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Galen Rowell</figcaption>
+          </figure>
+          <figure data-topic="Vivian Maier">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Vivian%20Maier%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Vivian Maier</figcaption>
+          </figure>
+          <figure data-topic="Fan Ho">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Fan%20Ho%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Fan Ho</figcaption>
+          </figure>
+          <figure data-topic="Diane Arbus">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Diane%20Arbus%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Diane Arbus</figcaption>
+          </figure>
+          <figure data-topic="Michael Kenna">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Michael%20Kenna%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Michael Kenna</figcaption>
+          </figure>
+          <figure data-topic="Josef Koudelka">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Josef%20Koudelka%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Josef Koudelka</figcaption>
+          </figure>
+          <figure data-topic="Sebastião Salgado">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Sebasti%C3%A3o%20Salgado%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Sebastião Salgado</figcaption>
+          </figure>
+          <figure data-topic="Simon Marsden">
+            <a href="https://www.google.com/search?tbm=isch&amp;q=Simon%20Marsden%20photography" rel="noopener" target="_blank">View photographic work</a>
+            <figcaption>Simon Marsden</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer>
+        <h2>Sources &amp; limitations</h2>
+        <p>All preset mappings and artist associations are carried forward from the previous guide and remain provisional; not every individual stock or artist was independently researched. App dates may refer to a film family, not the exact version. The actual brand name and internal simulation profiles are unconfirmed. The image arrows open Wikimedia Commons searches; no external images are needed to use this page offline.</p>
+        <p>Manufacturer references: <a href="https://www.kodakprofessional.com/sites/default/files/2025-07/e4050.pdf">Kodak Portra 400 technical data</a> · <a href="https://www.ilfordphoto.com/technical-data/">Ilford technical data (including FP4 Plus)</a>. These confirm the real films’ characteristics, not the app mappings.</p>
+      </footer>
+    </main>
+    <script>
+      const $ = id => document.getElementById(id);
+      function filter() { let q = $('search').value.toLowerCase().trim(), n = 0; document.querySelectorAll('section:has(table)').forEach(s => { let visible = 0; s.querySelectorAll('tbody tr').forEach(r => { r.hidden = !r.textContent.toLowerCase().includes(q); if (!r.hidden) {
+          visible++;
+          n++;
+      } }); s.hidden = !visible; }); $('count').textContent = n + ' matching entries'; }
+      $('search').addEventListener('input', filter);
+      function sortTable(th, i) { let b = th.closest('table').tBodies[0], a = [...b.rows], dir = th.dataset.dir === '1' ? -1 : 1; th.dataset.dir = dir; a.sort((x, y) => dir * x.cells[i].textContent.trim().localeCompare(y.cells[i].textContent.trim(), undefined, { numeric: true })); a.forEach(r => b.append(r)); }
+      document.querySelectorAll('th').forEach(th => th.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          th.click();
+      } }));
+      filter();
+    </script>
+    <script>
+      (async () => { const cards = [...document.querySelectorAll('figure[data-topic]')]; for (let i = 0; i < cards.length; i += 4) {
+          await Promise.allSettled(cards.slice(i, i + 4).map(async (f) => { const q = f.dataset.topic; const u = 'https://en.wikipedia.org/w/api.php?origin=*&action=query&format=json&generator=search&gsrsearch=' + encodeURIComponent(q) + '&gsrlimit=1&prop=pageimages&pithumbsize=480'; const r = await fetch(u); const j = await r.json(); const p = Object.values(j.query?.pages || {})[0]; if (!p?.thumbnail?.source)
+              return; const im = document.createElement('img'); im.src = p.thumbnail.source; im.alt = 'Reference image: ' + p.title; im.loading = 'lazy'; im.onerror = () => im.remove(); f.prepend(im); const a = document.createElement('a'); a.href = 'https://en.wikipedia.org/?curid=' + p.pageid; a.textContent = 'Image source: Wikipedia'; a.target = '_blank'; a.rel = 'noopener'; f.append(a); }));
+      } })();
+    </script>
+  </body>
+</html>
